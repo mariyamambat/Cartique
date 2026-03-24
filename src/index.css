@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/*
+  App-level defaults; Tailwind handles utilities.
+  Prefer theme tokens in @theme if you extend the design system later.
+*/
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply m-0 min-h-svh;
+  }
+}
+
+.product-detail-swiper .swiper-pagination-bullet-active {
+  background-color: #0f172a;
+}
+
+.Toastify__toast {
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+}
